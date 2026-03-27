@@ -102,5 +102,6 @@ int main() {
             my_file << results.at(i).elapsed_time << "\n";
         }
     }
+    cout << "done" << endl;
     return 0;
 }
